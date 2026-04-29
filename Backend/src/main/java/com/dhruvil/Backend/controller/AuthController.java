@@ -3,7 +3,6 @@ package com.dhruvil.Backend.controller;
 import com.dhruvil.Backend.dto.LoginRequestDto;
 import com.dhruvil.Backend.dto.LoginResponseDto;
 import com.dhruvil.Backend.dto.SignupRequestDto;
-import com.dhruvil.Backend.dto.SignupResponseDto;
 import com.dhruvil.Backend.repository.UserRepository;
 import com.dhruvil.Backend.security.AuthService;
 import lombok.RequiredArgsConstructor;
